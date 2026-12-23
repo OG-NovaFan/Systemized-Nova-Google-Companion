@@ -1,0 +1,35 @@
+# Systemized Nova Google Companion
+
+A simple root module that restores Google Discover feed functionality in **Nova Launcher** on newer Google App versions.
+
+---
+
+## 📖 Overview
+
+Recent Google App updates (`17.83.xx+`) restrict Google Discover feed access exclusively to system applications (such as stock OEM launchers), breaking third-party companion apps like **Nova Google Companion**.
+
+This module resolves the issue by systemlessly mounting **Nova Google Companion** directly into `/system/priv-app`, granting it the privileged system permissions required for the Discover feed to work as expected.
+
+> [!IMPORTANT]
+> * **Root Required:** Your device must be rooted with a manager capable of flashing modules (**Magisk**, **KernelSU**, or **APatch**).
+> * **Nova Launcher Only:** This module specifically fixes the Google Discover feed for **Nova Launcher**. It will not restore feed access for other third-party launchers.
+
+---
+
+## 📥 Installation
+
+1. **Download the Module:**
+   Go to the **[Releases Page](https://github.com)** and download `Systemized_NovaGoogleCompanion.zip` from the **Assets** section.
+   *(⚠️ Do **not** download the `Source code` archives.)*
+2. **Flash in Your Root Manager:**
+   Open **Magisk**, **KernelSU**, or **APatch** and navigate to the **Modules** tab.
+3. **Install & Reboot:**
+   Tap **Install from storage**, select `Systemized_NovaGoogleCompanion.zip`, and **Reboot** your device.
+
+---
+
+## 💬 Questions & Support
+
+Need help troubleshooting or have questions about Nova Launcher? Join the community on Discord:
+
+👉 **[Nova Launcher Lives! Discord Server](https://discord.com)**
