@@ -2,8 +2,6 @@
 
 A simple root module that restores Google Discover feed functionality in **Nova Launcher** on newer Google App versions.
 
----
-
 ## 📖 Overview
 
 Recent Google App updates (`17.83.xx+`) restrict Google Discover feed access exclusively to system applications (such as stock OEM launchers), breaking third-party companion apps like **Nova Google Companion**.
@@ -14,22 +12,15 @@ This module resolves the issue by systemlessly mounting **Nova Google Companion*
 > * **Root Required:** Your device must be rooted with a manager capable of flashing modules (**Magisk**, **KernelSU**, or **APatch**).
 > * **Nova Launcher Only:** This module specifically fixes the Google Discover feed for **Nova Launcher**. It will not restore feed access for other third-party launchers.
 
----
-
 ## 📥 Installation
 
-1. **Download the Module:**
-   Go to the **[Releases Page](https://github.com)** and download `Systemized_NovaGoogleCompanion.zip` from the **Assets** section.
-   *(⚠️ Do **not** download the `Source code` archives.)*
-2. **Flash in Your Root Manager:**
-   Open **Magisk**, **KernelSU**, or **APatch** and navigate to the **Modules** tab.
-3. **Install & Reboot:**
-   Tap **Install from storage**, select `Systemized_NovaGoogleCompanion.zip`, and **Reboot** your device.
-
----
+1. **Uninstall Existing App:** Uninstall the **Nova Google Companion** user app from your device if it is currently installed.
+2. **Download the Module:** Go to the [Releases Page](https://github.com) and download `Systemized_NovaGoogleCompanion.zip` from the **Assets** section. *(⚠️ Do not download the **Source code** archives.)*
+3. **Flash in Your Root Manager:** Open **Magisk**, **KernelSU**, or **APatch** and navigate to the **Modules** tab.
+4. **Install & Reboot:** Tap **Install from storage**, select `Systemized_NovaGoogleCompanion.zip`, and **Reboot** your device.
 
 ## 💬 Questions & Support
 
 Need help troubleshooting or have questions about Nova Launcher? Join the community on Discord:
 
-👉 **[Nova Launcher Lives! Discord Server](https://discord.com/invite/novalauncherlives)**
+👉 [Nova Launcher Lives! Discord Server](https://https://discord.com/invite/novalauncherlives)
