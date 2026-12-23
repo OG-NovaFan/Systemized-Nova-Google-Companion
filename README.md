@@ -32,4 +32,4 @@ This module resolves the issue by systemlessly mounting **Nova Google Companion*
 
 Need help troubleshooting or have questions about Nova Launcher? Join the community on Discord:
 
-👉 **[Nova Launcher Lives! Discord Server](https://discord.com)**
+👉 **[Nova Launcher Lives! Discord Server](https://discord.com/invite/novalauncherlives)**
