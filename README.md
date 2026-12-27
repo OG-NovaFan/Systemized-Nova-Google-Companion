@@ -27,3 +27,5 @@ This module resolves the issue by systemlessly mounting **Nova Google Companion*
 Need help troubleshooting or have questions about Nova Launcher? Join the community on Discord:
 
 👉 [Nova Launcher Lives! Discord Server](https://discord.com/invite/novalauncherlives)
+
+<sub>**Disclaimer:** By downloading and installing you acknowledge and agree you are solely responsible for any changes made to your device. This independent community workaround is not affiliated with or endorsed by Google LLC or Nova Launcher (Instabridge Sweden AB), and bypassing client-side app restrictions may conflict with Google's Terms of Service.</sub>
