@@ -11,7 +11,7 @@ This module resolves the issue by systemlessly mounting **Nova Google Companion*
 > [!IMPORTANT]
 > **Requirements & Compatibility**
 > - **Root Required:** Your device must be rooted with **Magisk**, **KernelSU**, or **APatch**.
-> - **KernelSU & APatch Users:** Requires an active mounting metamodule such as [**NoMount**](https://github.com) (or another `/system` mounting metamodule). On KernelSU, also disable **Umount modules** in **App Profile** for **Nova Launcher** and the **Google App** if the feed doesn't appear after rebooting.
+> - **KernelSU & APatch Users:** Requires an active mounting metamodule such as [**NoMount**](https://github.com/maxsteeel/nomount) (or another `/system` mounting metamodule). On KernelSU, also disable **Umount modules** in **App Profile** for **Nova Launcher** and the **Google App** if the feed doesn't appear after rebooting.
 > - **Magisk Users:** No metamodule is needed. Just flash and reboot. Make sure **Nova Launcher** and the **Google App** (`com.google.android.googlequicksearchbox`) are **not** on your DenyList.
 > - **Nova Launcher Only:** This module only restores the Google Discover feed for **Nova Launcher**, not other third-party launchers.
 
