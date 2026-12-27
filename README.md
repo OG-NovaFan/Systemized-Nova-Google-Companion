@@ -8,11 +8,12 @@ Recent Google App updates (`17.83.xx+`) restrict Google Discover feed access exc
 
 This module resolves the issue by systemlessly mounting **Nova Google Companion** directly into `/system/priv-app`, granting it the privileged system permissions required for the Discover feed to work as expected.
 
-> **Important**
-> - **Root Required:** Your device must be rooted with a manager capable of flashing modules (**Magisk**, **KernelSU**, or **APatch**).
-> - **KernelSU & APatch Users (Metamodule Required):** Modern versions of both KernelSU and APatch require an active mounting metamodule to mount `/system` directories. [NoMount](https://github.com) is recommended, though alternatives like `meta-overlayfs`, `meta-magic_mount`, or `Hybrid Mount` also work. On KernelSU, also open **App Profile** and disable **Umount modules** for both **Nova Launcher** and the **Google App** if the Discover feed does not appear after rebooting.
-> - **Magisk Users (No Metamodule Needed):** Magisk mounts `/system` natively—just flash and reboot. However, make sure neither **Nova Launcher** nor the **Google App** (`com.google.android.googlequicksearchbox`) is added to your DenyList, or the systemized companion app will be hidden from them.
-> - **Nova Launcher Only:** This module specifically fixes the Google Discover feed for **Nova Launcher**. It will not restore feed access for other third-party launchers.
+> [!IMPORTANT]
+> **Requirements & Compatibility**
+> - **Root Required:** Your device must be rooted with **Magisk**, **KernelSU**, or **APatch**.
+> - **KernelSU & APatch Users:** Requires an active mounting metamodule such as [**NoMount**](https://github.com) (or another `/system` mounting metamodule). On KernelSU, also disable **Umount modules** in **App Profile** for **Nova Launcher** and the **Google App** if the feed doesn't appear after rebooting.
+> - **Magisk Users:** No metamodule is needed. Just flash and reboot. Make sure **Nova Launcher** and the **Google App** (`com.google.android.googlequicksearchbox`) are **not** on your DenyList.
+> - **Nova Launcher Only:** This module only restores the Google Discover feed for **Nova Launcher**, not other third-party launchers.
 
 ## 📥 Installation
 
