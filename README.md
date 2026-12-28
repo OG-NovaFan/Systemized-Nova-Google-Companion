@@ -3,10 +3,9 @@
 A simple root module that restores Google Discover feed functionality in **Nova Launcher** on newer Google App versions.
 
 ## 📖 Overview
-
 Recent Google App updates (`17.83.xx+`) restrict Google Discover feed access exclusively to system applications (such as stock OEM launchers), breaking third-party companion apps like **Nova Google Companion**.
 
-This module resolves the issue by systemlessly mounting **Nova Google Companion** directly into `/system/priv-app`, granting it the privileged system permissions required for the Discover feed to work as expected.
+This module bundles the official, unmodified **Nova Google Companion** APK (`com.teslacoilsw.launcherclientproxy`) and systemlessly mounts it directly into `/system/priv-app`, granting it the privileged system permissions required for the Discover feed to work as expected.
 
 > [!IMPORTANT]
 > **Requirements & Compatibility**
